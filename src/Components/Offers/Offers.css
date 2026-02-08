@@ -1,0 +1,154 @@
+.offers{
+    width:65%;
+    height: 70vh;
+    display: flex;
+    margin: auto;
+    padding: 0px 140px;
+      margin-bottom: 150px;
+    background: linear-gradient(180deg, #d97f92 0%, #e1ffea22 60%);
+    border-radius: 12px;
+
+}
+
+.offers-left{
+   flex: 1;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+  
+}
+.offers-left h2{
+    font-size: 80px;
+    color: #171717;
+    font-weight: 600;
+ 
+}
+.offers-left p{
+    font-size: 18px;
+    color: #171717;
+    font-weight: 600;
+}
+.offers-left button{
+ width: 282px;
+ height: 70px;
+    border-radius: 35px;
+    background: #ff4141;
+    border: none;
+    color: white;
+    font-size: 22px;
+    font-weight: 500;
+    margin-top: 30px;
+    cursor: pointer;
+}
+
+.offers-right{
+    flex: 1;
+    display: flex;
+    justify-content:flex-end;
+    align-items: center;
+    padding-top: 50px;
+}
+
+
+
+
+
+
+
+
+
+
+/* .offers {
+  width: 65%;
+  min-height: 70vh; 
+  display: flex;
+  align-items: center;
+  margin: auto;
+  padding: 40px 140px;
+  margin-bottom: 150px;
+  background: linear-gradient(180deg, #a6d97f 0%, #e1ffea22 60%);
+  border-radius: 16px;
+}
+
+.offers-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.offers-left h2 {
+  font-size: 80px;
+  color: #171717;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.offers-left p {
+  font-size: 18px;
+  color: #171717;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.offers-left button {
+  width: 282px;
+  height: 70px;
+  border-radius: 35px;
+  background: #ff4141;
+  border: none;
+  color: white;
+  font-size: 22px;
+  font-weight: 500;
+  margin-top: 30px;
+  cursor: pointer;
+}
+
+
+.offers-right {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-top: 50px;
+}  */
+
+
+
+@media (max-width: 768px) {
+  .offers {
+    width: 600px;
+    flex-direction: column;
+    padding: 100px 20px;
+    min-height: auto;
+    text-align: center;
+    margin-left: 67px;
+    margin-top: 50px;
+    border-radius: 12px;
+
+  }
+
+  .offers-left {
+    align-items: center;
+  }
+
+  .offers-left h2 {
+    font-size: 40px;
+  }
+
+  .offers-left p {
+    font-size: 16px;
+  }
+
+  .offers-left button {
+    width: 200px;
+    height: 55px;
+    font-size: 18px;
+  }
+
+  .offers-right {
+    justify-content: center;
+    padding-top: 30px;
+  }
+}
+

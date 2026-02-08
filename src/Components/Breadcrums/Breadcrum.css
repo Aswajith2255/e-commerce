@@ -1,0 +1,25 @@
+.breadcrumb {
+    display: flex;
+    flex-wrap: wrap; 
+    align-items: center;
+    gap: 8px; 
+    color: gray;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 60px 170px;
+    text-transform: capitalize;
+
+ 
+}
+
+
+
+
+@media (max-width: 768px) {
+    .breadcrumb {
+        margin: 40px 20px;
+        font-size: 14px;
+        gap: 6px;
+    }
+}
+
