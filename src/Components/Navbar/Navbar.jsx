@@ -19,10 +19,11 @@ const Navbar = () => {
       </div>
       <ul className='nav-menu'>
 
-<li onClick={() => setMenu("menu")}>
+
+{/* <li onClick={() => setMenu("menu")}>
   <Link style={{ textDecoration: 'none' }} to=''>Menu</Link>
   {menu === "menu" ? <hr /> : null}
-</li>
+</li> */}
 
 
         {/* <li onClick={()=>{setMenu("shop")}}><Link style={{textDecoration:'none'}} to='/Shop'>Shop</Link> {menu=== "shop"?<hr/>:<></>}</li> */}
@@ -43,3 +44,6 @@ const Navbar = () => {
 }
 
 export default Navbar
+
+
+
